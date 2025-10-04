@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-modal/static/css/main.6b73b52c.css",
+    "main.js": "/react-modal/static/js/main.68d98bfe.js",
+    "index.html": "/react-modal/index.html",
+    "main.6b73b52c.css.map": "/react-modal/static/css/main.6b73b52c.css.map",
+    "main.68d98bfe.js.map": "/react-modal/static/js/main.68d98bfe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6b73b52c.css",
+    "static/js/main.68d98bfe.js"
+  ]
+}
